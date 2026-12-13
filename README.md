@@ -1,3 +1,7 @@
+# LearnHarness (fork)
+
+This is a fork of [LearnHarness](https://github.com/amosblomqvist/learnharness), an AI-assisted learning app. The project documentation below is maintained by the upstream authors; follow their site and repository for current releases.
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/assets/lh_banner_dark.png">
